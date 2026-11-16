@@ -8,7 +8,7 @@
     - '--ignore-unknown'
     - '--log-level=warn'
   additional_dependencies:
-    - prettier@3.9.10
+    - prettier@3.10.1
   types:
     - file
   exclude: ((^|/)node_modules/|\.min\.(css|js)$|\.(html|php)$)
